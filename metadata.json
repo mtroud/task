@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة المهام اليومية",
+  "description": "نظام متكامل لإدارة المهام اليومية مع لوحة تحكم إدارية، تقارير دورية، وتصميم متجاوب بالكامل باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
